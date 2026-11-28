@@ -38,7 +38,7 @@ New Era University
 
 ## 📫 Contact Me
 
-- **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/justin-casiano-64bb433b2)
+- **LinkedIn:** [www.linkedin.com/in/justin-casiano-64bb433b2](www.linkedin.com/in/justin-casiano-64bb433b2)
 - **Email:** [aqcsjustin@gmail.com](mailto:aqcsjustin@gmail.com)
 
 ---
