@@ -39,7 +39,7 @@ New Era University
 ## 📫 Contact Me
 
 - **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/justin-casiano-64bb433b2)
-- **Email:** [juandelacruz@gmail.com](mailto:aqcsjustin@gmail.com)
+- **Email:** [aqcsjustin@gmail.com](mailto:aqcsjustin@gmail.com)
 
 ---
 
